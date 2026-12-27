@@ -1914,6 +1914,27 @@ dialog .bad{color:#efa273}
 .mobile .finale .ruler{padding-bottom:9px}
 .mobile .close-lede{font-size:15px}
 
+.walkthrough{flex:1;display:grid;grid-template-rows:repeat(3,1fr);margin:40px 0 30px}
+.walkthrough>div{display:grid;grid-template-columns:110px 1fr 152px;gap:24px;align-items:center;border-top:1px solid var(--hair)}
+.walkthrough span{font:500 44px var(--mono);color:var(--signal);letter-spacing:-.06em}
+.walkthrough b{font-size:24px}
+.walkthrough p{margin-top:12px;font-size:17.5px;line-height:1.64;color:var(--ink-2)}
+.walkthrough em,.opening-cue span{font:14px var(--mono);letter-spacing:.1em;color:var(--proof)}
+.walkthrough em{text-align:right}
+.opening-cue{display:flex;gap:33px;align-items:center;padding:22px 30px;border-left:3px solid var(--signal);background:linear-gradient(90deg,#35271b88,transparent)}
+.opening-cue span{color:var(--peach)}
+.opening-cue p{font-weight:550;font-size:24px}
+.chapter-1 .storyline{color:var(--ink);font-size:23px;line-height:1.65}
+.mobile .walkthrough{display:block;margin:22px 0}
+.mobile .walkthrough>div{padding:18px 0;grid-template-columns:37px 1fr;gap:6px 11px}
+.mobile .walkthrough span{font-size:22px;align-self:start}
+.mobile .walkthrough b,.mobile .opening-cue p{font-size:18px}
+.mobile .walkthrough p{font-size:15px;margin:7px 0}
+.mobile .walkthrough em{grid-column:2;text-align:left;font-size:12px}
+.mobile .opening-cue{display:block;padding:10px 14px}
+.mobile .opening-cue p{margin-top:6px;line-height:1.5}
+.mobile .chapter-1 .storyline{font-size:19px}
+
 </style></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs><symbol id="ribbon" viewBox="0 0 32 32"><path fill="#cd5846" d="M10 12h12v5h3v11l-5-4-4 6-5-6-4 4V17h3z"/><path fill="#eeae46" d="M2 4h10v3h8V4h10v11h-6v3H8v-3H2z"/><path fill="#873e32" d="M5 7h5v3h3v3H5zm17 0h5v6h-8v-3h3z"/><path fill="#ffebae" d="M13 7h6v10h-6z"/></symbol>
 <symbol id="gift" viewBox="0 0 32 34">
@@ -2300,22 +2321,16 @@ dialog .bad{color:#efa273}
     </div>
 
     <section class="c5">
-      <div class="ilb">05 · THE CASE</div>
-      <h2 class="ihd">给《王者荣耀》设计一名游走英雄</h2>
-<div class="sub5">原创英雄提案　/　圣诞老登　·　保护型辅助　　今天只截取一波发育路团战，所有数值都是为这次试玩设定的。</div>
-<div class="need5">
- <div class="sig"><div class="k">我方正在压塔</div><div class="v">坦克顶在前面，还剩 <b>10%</b> 的血。射手在后面点塔，还剩 <b>30%</b>。</div></div>
- <div><div class="k">对面打野露头了</div><div class="v">草里冲出一名刺客，直奔射手。坦克还在往前冲，想把团开起来。</div></div>
- <div><div class="k">你是辅助</div><div class="v">手里有一份礼物。你是跟着坦克往前冲，还是<b>回头保射手</b>？</div></div>
+      <div class="ilb">05 · FROM SKILLS TO PRACTICE</div>
+<h2 class="ihd">AI 说“做完了”，<i>你怎么验？</i></h2>
+<div class="sub5">接下来，我们用同一个例子走一遍。每次看到 AI 的回答之前，先想想自己会怎么做。</div>
+<div class="walkthrough">
+ <div><span>01</span><div><b>听一句原话</b><p>先别急着写提示词。哪一个词，换个人听就可能有另一种理解？</p></div><em>找出分歧</em></div>
+ <div><span>02</span><div><b>看一次选择</b><p>带着这个分歧去看助手用了什么技能。它从哪里找依据，又把哪个决定留给了你？</p></div><em>说清依据</em></div>
+ <div><span>03</span><div><b>动手改一个条件</b><p>先猜结果，再打开产出试一次。如果跟你想的不一样，回头查是哪一步开始不同。</p></div><em>亲手验证</em></div>
 </div>
-<div class="hero-brief">
- <div class="brief-title"><span>角色设计任务</span><b>设计一个让射手敢多打一下的辅助</b><p>“放心点塔，我看着草里。”</p></div>
- <div class="brief-line"><em>01</em><b>定位置</b><p>他靠什么保护队友？站在坦克身后和守在射手身边，能做的事有什么不同？</p><span>角色定位</span></div>
- <div class="brief-line"><em>02</em><b>配技能</b><p>被动备礼，一技能减速，二技能给盾，大招击退。先交哪招，哪招得捏在手里？</p><span>技能组合</span></div>
- <div class="brief-line"><em>03</em><b>打一波团</b><p>让同一个刺客从同一片草里出来。只改一次出手，看射手能不能活下来继续输出。</p><span>试玩与验证</span></div>
-</div>
-<div class="case-route"><b>想清楚</b><span>低血量和高风险是一回事吗？</span><i></i><b>做出来</b><span>做一段能重放的团战</span><i></i><b>交出去</b><span>让同事复现两种结局</span></div>
-</section><div class="hook5">我还没做过英雄策划，<b>手上有 55 个技能，先请哪个帮忙？</b></div></div></main>
+<div class="opening-cue"><span>开始之前</span><p>假如我只说一句话，你会先追问什么？</p></div>
+</section></div></main>
 </template>
 <template id="oldman"><svg viewBox="-4 -5 104 96" aria-hidden="true" class="santa" shape-rendering="crispEdges">
 <path fill="#06080c" d="M12 82h63v3H12z"/><g class="scarf"><path fill="#70232d" d="M23 47H9v-4H2v11h7v4h7v6h16z"/><path fill="#ea5130" d="M2 43h7v3h10v4h7v5H14v-3H7v-3H2z"/>
@@ -2345,7 +2360,7 @@ dialog .bad{color:#efa273}
 <div id="notice" role="status"></div>
 <script>
 'use strict';
-const acts=[["我有一个离谱的想法", "想给《王者荣耀》提个新辅助，让射手敢多点两下塔。", [["01", "poteto-help", "从哪一招开始，最快看出这名辅助能不能保人？"], ["02", "setup-pstack", "只试一个目标选择，需要先配一套模型吗？"], ["03", "poteto-mode", "把“血量最低”做成可以切换的两种推荐。"]]], ["我们好像理解得不一样", "前排血条短，后排却快被切。到底该把礼物给谁？", [["04", "sharpen", "让两种理解在同一波团里指向不同的人。"], ["05", "in-your-own-words", "别重复需求，直接说说射手和坦克各剩多少血。"]]], ["刺客进场，老登站哪儿？", "坦克在塔前，射手压线。你去帮谁？", [["06", "architect", "用站位、施法方向和反制机会设计一整套技能。"], ["07", "principle-model-the-domain", "把一次突进拆成先手、贴脸和第二刀。"]]], ["让几个 AI 分别当游戏策划", "厚盾、强开、反打，哪套能让射手多打一下？", [["14", "arena", "给三套技能同一个切后排的场景。"], ["15", "swarm", "换收礼人、雪球目标和大招时机，逐一复核。"], ["46", "interrogate", "射手一定能活，就是好设计吗？"], ["11", "principle-exhaust-the-design-space", "切换预判、跟团和反手保护，试试差别。"], ["12", "principle-redesign-from-first-principles", "能让新手看懂，又给老玩家留操作吗？"]]], ["进训练场，亲手保一次人", "站在射手身边，等刺客从草里出来。", [["13", "figure-it-out", "先算清楚伤害，再做一波能重放的团战。"], ["08", "principle-foundational-thinking", "同一份战斗记录怎样驱动动画和战报？"], ["09", "principle-type-system-discipline", "只有一份礼物，能不能发出两次？"], ["10", "principle-boundary-discipline", "“没看到刺客”和“伤害为零”该怎么区分？"], ["19", "principle-laziness-protocol", "要保住射手，哪些操作必须由玩家做？"], ["20", "principle-subtract-before-you-add", "去掉两套重复计算护盾的逻辑。"], ["21", "principle-build-the-lever", "让不同设计用同一组刺客突进来对照。"], ["23", "principle-sequence-verifiable-units", "把画面停在第一刀，核对护盾和血量。"], ["17", "principle-never-block-on-the-human", "等策划决定技能手感时还能先做什么？"], ["53", "typescript-best-practices", "亲手试一波，看看大招能不能赶在第二刀前。"]]], ["老登的盾，怎么挡了两次？", "礼盒明明只有一份，射手却多出了 20 点血。", [["36", "how", "顺着一次施法定位第一次多出的盾。"], ["37", "why", "旧动效为什么也会加盾？"], ["38", "principle-fix-root-causes", "修正第一次多写，不给血条打补丁。"], ["39", "principle-attack-the-premise", "禁了连点还能复现，错的是哪个假设？"], ["25", "principle-make-operations-idempotent", "重放同一条技能消息，护盾会翻倍吗？"], ["26", "principle-separate-before-serializing-shared-state", "旧团战的动画能改到新局吗？"], ["40", "correct", "怎样让下一次错误有据可查？"]]], ["AI 说修好了，我怎么相信它？", "用同一刀、同一份礼物检验前后差异。", [["28", "pstack-tdd", "先让旧实现失败，再换修正版。"], ["29", "principle-test-behavior-not-implementation", "换掉礼盒动画，哪些结果必须相同？"], ["27", "principle-prove-it-works", "亲自放一次盾，看受击前后的读数。"], ["30", "create-verification-skill", "让没听过讲解的人也能验收。"], ["31", "create-formal-verification-skill", "哪些输入组合都不能重复加盾？"], ["32", "maintain-verification-skill", "按钮改名后，检查有没有空跑？"], ["35", "blast-radius", "一处修复会影响另外两招吗？"]]], ["射手活了，这个英雄就好玩吗？", "辅助能操作，刺客也得有反打的机会。", [["50", "principle-experience-first", "同一波团，试试不同的保护强度。"], ["22", "principle-guard-the-context-window", "三版战报只带哪几条回来？"], ["33", "benchmark-checklist", "比较前先确认每一组都运行过。"], ["34", "principle-explain-the-number", "有多少种救法，不等于玩家胜率。"], ["16", "show-me-your-work", "记下为什么留下反打型。"]]], ["给玩家的技能说明怎么写？", "玩家想先知道怎么保人，测试想知道什么时候算对。", [["24", "principle-migrate-callers-then-delete-legacy-apis", "旧的护盾入口还有谁在用？"], ["18", "principle-outcome-oriented-execution", "这份角色提案已经能验什么？"], ["41", "technical-writing", "分开写玩家技巧和测试路线。"], ["42", "unslop", "把一句空话换成能照做的提示。"], ["43", "principle-minimize-reader-load", "追一条规则需要读几层？"], ["44", "bro", "用队友听得懂的话说清连招。"], ["54", "make-bot-ui", "用面板复核一波，检查回执。"], ["55", "no-comments", "去掉会让人把护盾加两次的旧注释。"]]], ["再来一波，你会怎么打？", "这次刺客先晃一下，骗你交大，再扑向射手。", [["45", "ketchup", "先给刚回来的同事讲清改了什么。"], ["48", "recall", "哪些旧说法已经不能再信？"], ["47", "reflect", "回头看，什么分歧真正改变了英雄？"], ["51", "principle-encode-lessons-in-structure", "把可判断的教训写进检查。"], ["49", "automate-me", "把常用方法整理成角色评审技能。"], ["52", "pstack-teach", "换一波进场时机，让听众自己决定。"]]]];
+const acts=[["射手和坦克，先保谁？", "给《王者荣耀》设计一名原创游走英雄。", [["01", "poteto-help", "从哪一招开始，最快看出这名辅助能不能保人？"], ["02", "setup-pstack", "只试一个目标选择，需要先配一套模型吗？"], ["03", "poteto-mode", "把“血量最低”做成可以切换的两种推荐。"]]], ["我们好像理解得不一样", "前排血条短，后排却快被切。到底该把礼物给谁？", [["04", "sharpen", "让两种理解在同一波团里指向不同的人。"], ["05", "in-your-own-words", "别重复需求，直接说说射手和坦克各剩多少血。"]]], ["刺客进场，老登站哪儿？", "坦克在塔前，射手压线。你去帮谁？", [["06", "architect", "用站位、施法方向和反制机会设计一整套技能。"], ["07", "principle-model-the-domain", "把一次突进拆成先手、贴脸和第二刀。"]]], ["让几个 AI 分别当游戏策划", "厚盾、强开、反打，哪套能让射手多打一下？", [["14", "arena", "给三套技能同一个切后排的场景。"], ["15", "swarm", "换收礼人、雪球目标和大招时机，逐一复核。"], ["46", "interrogate", "射手一定能活，就是好设计吗？"], ["11", "principle-exhaust-the-design-space", "切换预判、跟团和反手保护，试试差别。"], ["12", "principle-redesign-from-first-principles", "能让新手看懂，又给老玩家留操作吗？"]]], ["进训练场，亲手保一次人", "站在射手身边，等刺客从草里出来。", [["13", "figure-it-out", "先算清楚伤害，再做一波能重放的团战。"], ["08", "principle-foundational-thinking", "同一份战斗记录怎样驱动动画和战报？"], ["09", "principle-type-system-discipline", "只有一份礼物，能不能发出两次？"], ["10", "principle-boundary-discipline", "“没看到刺客”和“伤害为零”该怎么区分？"], ["19", "principle-laziness-protocol", "要保住射手，哪些操作必须由玩家做？"], ["20", "principle-subtract-before-you-add", "去掉两套重复计算护盾的逻辑。"], ["21", "principle-build-the-lever", "让不同设计用同一组刺客突进来对照。"], ["23", "principle-sequence-verifiable-units", "把画面停在第一刀，核对护盾和血量。"], ["17", "principle-never-block-on-the-human", "等策划决定技能手感时还能先做什么？"], ["53", "typescript-best-practices", "亲手试一波，看看大招能不能赶在第二刀前。"]]], ["老登的盾，怎么挡了两次？", "礼盒明明只有一份，射手却多出了 20 点血。", [["36", "how", "顺着一次施法定位第一次多出的盾。"], ["37", "why", "旧动效为什么也会加盾？"], ["38", "principle-fix-root-causes", "修正第一次多写，不给血条打补丁。"], ["39", "principle-attack-the-premise", "禁了连点还能复现，错的是哪个假设？"], ["25", "principle-make-operations-idempotent", "重放同一条技能消息，护盾会翻倍吗？"], ["26", "principle-separate-before-serializing-shared-state", "旧团战的动画能改到新局吗？"], ["40", "correct", "怎样让下一次错误有据可查？"]]], ["AI 说修好了，我怎么相信它？", "用同一刀、同一份礼物检验前后差异。", [["28", "pstack-tdd", "先让旧实现失败，再换修正版。"], ["29", "principle-test-behavior-not-implementation", "换掉礼盒动画，哪些结果必须相同？"], ["27", "principle-prove-it-works", "亲自放一次盾，看受击前后的读数。"], ["30", "create-verification-skill", "让没听过讲解的人也能验收。"], ["31", "create-formal-verification-skill", "哪些输入组合都不能重复加盾？"], ["32", "maintain-verification-skill", "按钮改名后，检查有没有空跑？"], ["35", "blast-radius", "一处修复会影响另外两招吗？"]]], ["射手活了，这个英雄就好玩吗？", "辅助能操作，刺客也得有反打的机会。", [["50", "principle-experience-first", "同一波团，试试不同的保护强度。"], ["22", "principle-guard-the-context-window", "三版战报只带哪几条回来？"], ["33", "benchmark-checklist", "比较前先确认每一组都运行过。"], ["34", "principle-explain-the-number", "有多少种救法，不等于玩家胜率。"], ["16", "show-me-your-work", "记下为什么留下反打型。"]]], ["给玩家的技能说明怎么写？", "玩家想先知道怎么保人，测试想知道什么时候算对。", [["24", "principle-migrate-callers-then-delete-legacy-apis", "旧的护盾入口还有谁在用？"], ["18", "principle-outcome-oriented-execution", "这份角色提案已经能验什么？"], ["41", "technical-writing", "分开写玩家技巧和测试路线。"], ["42", "unslop", "把一句空话换成能照做的提示。"], ["43", "principle-minimize-reader-load", "追一条规则需要读几层？"], ["44", "bro", "用队友听得懂的话说清连招。"], ["54", "make-bot-ui", "用面板复核一波，检查回执。"], ["55", "no-comments", "去掉会让人把护盾加两次的旧注释。"]]], ["再来一波，你会怎么打？", "这次刺客先晃一下，骗你交大，再扑向射手。", [["45", "ketchup", "先给刚回来的同事讲清改了什么。"], ["48", "recall", "哪些旧说法已经不能再信？"], ["47", "reflect", "回头看，什么分歧真正改变了英雄？"], ["51", "principle-encode-lessons-in-structure", "把可判断的教训写进检查。"], ["49", "automate-me", "把常用方法整理成角色评审技能。"], ["52", "pstack-teach", "换一波进场时机，让听众自己决定。"]]]];
 const all=Object.fromEntries(acts.flatMap(([title,h,items],i)=>items.map(([n,key,q])=>[+n,{key,q,act:i+1,title}])));
 const task='先单测二技能送礼，暂时不算护盾。给射手和坦克各一条血条，点一下送出唯一的礼物。标出你选了谁、依据什么，让我能换一种选法再试。';
 const roles=['射手','坦克'],limit=[100,1000];
@@ -2536,7 +2551,7 @@ function courseLesson(i){
 const panelType={6:'角色',7:'地图',14:'对比',15:'表格',46:'评审',11:'试玩',12:'界面',8:'表格',9:'检查',10:'输入',21:'表格',23:'回放',53:'试玩',36:'故障',38:'对照',39:'实验',25:'实验',26:'实验',40:'检查',28:'检查',27:'试玩',30:'复核',31:'枚举',32:'巡检',35:'检查',50:'试玩',22:'表格',33:'实测',34:'表格',16:'决策',24:'核对',42:'改稿',43:'代码',54:'面板',48:'记录',51:'检查',52:'练习'};
 const stageLabels=['起手定调','厘清需求','英雄设计','对比方案','实操原型','排查故障','验证修复','难度与体验','交接发布','经验迁移'];
 const sceneNotes=[
- ['假如我能给《王者荣耀》提个新英雄，我想做一名圣诞辅助。别人给射手发“撤退”，他想让射手敢多点两下塔。','先只试二技能的选人。暂时拿掉护盾和伤害，看一份礼物会落在谁手里。'],
+ ['“我想给《王者荣耀》设计一名游走英雄，让射手敢多点两下塔。”','我方正在压塔。坦克只剩 10% 的血，射手还有 30%，可对面打野正从侧草冲向射手。老登只有一份礼物，你会给谁？'],
  ['我说“给血量最低的人”。助手选了坦克，可我指的是只剩 30 点血的射手。','找一组让两种解释指向不同人的数字，再让助手把这条规则讲回来。'],
  ['我方坦克已经冲上去。射手还在塔前输出，敌方打野刚从侧草露头。老登如果跟着坦克走，谁管身后的刺客？','把老登放在射手与侧草之间。让他能给盾、拦刺客，还得给对手留出骗大的机会。'],
  ['盾厚到能扛两刀，玩家为什么还要瞄准雪球？把大招做得又大又快，刺客还有机会进场吗？','给三版英雄同一波突进。先比实际能救下哪些人，再看哪一个决定值得玩家亲自做。'],
@@ -2553,7 +2568,7 @@ function scene(n){
  return `<div class="intro chapter">${introbar('CASE · '+pad(n))}<section class="chapter-body chapter-${n}"><div>
  <div class="ilb">第${ordinals[n-1]}幕　/　${stageLabels[n-1]}　·　${list.length} 个技能${list.length>4?'　/　下列为本幕选读':''}</div>
  <h2 class="ihd">${name}<i>${name.endsWith('？')?'':'.'}</i></h2><p class="storyline">${story}</p>
- <div class="focus"><small>这一步要解决什么</small><p>${goal}</p></div>
+ <div class="focus"><small>${n===1?'发育路 · 你来做第一次选择':'这一步要解决什么'}</small><p>${goal}</p></div>
  <div class="chapter-skills">${fields.map(([id,key,q])=>`<div><b>P${id}</b><code>${key}</code><span>${q}</span></div>`).join('')}</div></div>
  ${n===1?heroIntro():n===2?beforeRound(n):stageVisual(n)}</section></div>`
 }
@@ -3325,7 +3340,7 @@ function collection(context=false){
  modal(context?'当前会话 · 参考材料':'按技能查产出',about+`<div class="materials">${list.map(i=>docButton(lesson(i))).join('')}</div>`,btn('close','回到讲解','accent'))
 }
 function menu(){
- const intro=['今日美食 · 蒸土豆','关于 pstack','55 个技能','怎么调用','案例说明'];
+ const intro=['今日美食 · 蒸土豆','关于 pstack','55 个技能','怎么调用','怎么跟着练'];
  const list=acts.map(([name,h,ids],i)=>`<div class="chapter-row"><div>${btn(i<chapters.length?'jump:'+chapterPage[i]:'later:'+i,pad(i+1)+'　'+name)}<small>${i<chapters.length?'进入本幕':'查看提纲'}</small></div>${i<chapters.length?ids.map(([k,key])=>btn('jump:'+skillPage(+k),'P'+k+' · '+key,'chip')).join(''):''}</div>`).join('');
  modal('分享目录',`<p>开篇</p><div class="opts">${intro.map((t,i)=>btn('jump:'+i,t,'opt')).join('')}</div><p>案例 · 十幕故事</p>${list}`,btn('reset','重新开始','aux')+btn('jump:'+endPage,'终页 · 同一波团战','accent'))
 }
