@@ -64,7 +64,7 @@ button:not(:disabled):active{transform:scale(.96)}
 .creep.red{color:#cf554a;transform:scaleX(-1)}
 #big-box{position:absolute;z-index:7;width:calc(var(--s)*76px);height:calc(var(--s)*81px);transform:translate(-50%,-50%) rotate(-8deg);filter:drop-shadow(0 0 10px #f6b443)}
 .tower-name,.brush-tag{position:absolute;z-index:2;font:600 clamp(10px,calc(10px * var(--s)),18px) var(--mono);text-shadow:0 1px 4px #001424;letter-spacing:.14em}
-.tower-name{left:89%;top:38%;transform:translateX(-50%);background:#251720b8;color:#ffc9af;padding:3px 6px;border-radius:2px}
+.tower-name{white-space:nowrap;left:89%;top:38%;transform:translateX(-50%);background:#251720b8;color:#ffc9af;padding:3px 6px;border-radius:2px}
 .tower-name span{color:#fe8567;margin-right:4px}.brush-tag{top:22%;left:14%;color:#aadccbbd}
 
 .ico{width:1.32em;height:1.32em;display:block;flex:none}
@@ -317,7 +317,7 @@ dialog .panelbody{overscroll-behavior:contain}
  .stage[data-phase=ended] .endcard{padding:6px 0}
 }
 @media(min-aspect-ratio:1.2){
- .tower-name{left:91%}
+ .tower-name{left:auto;right:2.8%;transform:none}
  .stage[data-phase=ended] #decision{top:9%;width:48%}
  .stage[data-phase=ended] .endcard{padding-block:calc(9 * var(--ui))}
 }
@@ -855,7 +855,7 @@ function draw(){
  const from=[spawn[0]+bait*s*37,spawn[1]+bait*s*27];
  const impact=[ally[0]+s*57,ally[1]+s*4];
  let enemy=xy(from,impact,(t-r.first+220)/220);
- if(e.cut)enemy=xy(impact,[width*.60,height*.285],(t-r.land)/280);
+ if(e.cut)enemy=xy(impact,[width*(tall?.505:.563),height*(tall?.287:.352)],(t-r.land)/280);
  if(e.isSlow)enemy[0]+=s*7*Math.sin((t-r.first)*.005);
  lowWorld(clock,t,r,e,enemy);renderUnits(clock,t,r,e,enemy);
  foreground(clock,t,r,e,enemy);
